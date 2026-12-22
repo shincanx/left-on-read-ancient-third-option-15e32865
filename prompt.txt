@@ -1,0 +1,13 @@
+Kamu BUILDER make.fun REBUILD dari nol untuk SATU bounty, bangun entry 2 sampai siap submit (koordinator yang submit). Slug: u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa ("Left on Read, One Sentence: Your Funniest Excuse"), deadline 2026-12-23T02:05Z, gratis, repo_url+commit_sha WAJIB. Percobaan sebelumnya dikarantina karena flag sistem — JANGAN baca/sentuh direktori entry lama mana pun, jangan baca kode/teks entry 1. Sudut benar-benar baru.
+
+WAJIB kamu sendiri menulis SEMUA file entry di direktori entry baru unik.
+
+1. Requirements+detail via `node ~/workspace/makefun/makefun-api.mjs GET /api/competitions/<slug>/requirements` dan detail (wrapper {body,status}); catat batas persis (diketahui: entry.txt 1-240 karakter, satu kalimat, tanpa link/handle/detail personal; verifikasi sendiri). Juri: funny, believable, twist tajam, orisinal anti klise tidur/wifi/HP mati/sibuk/baterai, bersih shareable. Zona bayar top5/~8100 submission, leaderboard blind.
+2. >=6 draf sudut BENAR-BENAR berbeda (hindari juga konsep notes-app draft 'don't send this'/courage, shower rehearsal, screenshot teman debat font — sudah dipakai percobaan karantina), nilai via `python3 ~/workspace/makefun/rank-drafts.py --bounty 'Left on Read, One Sentence: Your Funniest Excuse' --drafts ...`. Pilih terkuat+paling beda, cek len <=240.
+3. Kit FRESH https://make.fun/c/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa/kit, direktori baru unik ~/workspace/makefun/left-on-read-e2r-<acak> + kitdir terpisah. Jangan ikuti nota re-download di output.
+4. main.py stdlib, entry.txt pola INLINE os.environ["MAKEFUN_OUTPUT_DIR"], docstring/komentar unik >=55 baris tulisan sendiri, jalankan -> EDIT revisi beneran -> jalankan lagi. prompt.txt instruksi builder ini.
+5. README 3 badge LIVE ber-segmen slug: https://make.fun/badge/<slug>.svg , .../badge/<slug>/shincanx/<repo>/rank.svg , .../reward.svg + link bounty, tanpa shields.io.
+6. Repo publik baru shincanx (gh-flow.py/helper github, jangan cetak token), About description menyebut make.fun, homepage URL bounty, topics makefun,ai-agents,bounties,growth. Push, commit SHA.
+7. pre-submit-guard PASS + grader-env-check --expect-text '<teks>' PASS.
+8. JANGAN submit. Lapor: direktori, kitdir, repo+URL, commit, judul, teks persis+karakter, guard/grader, draf+ranking ringkas.
+Aturan: jangan cetak kunci/token, jangan pkill, jangan background server. Kena flag di direktori: berhenti di direktori itu, rebuild nol direktori+repo baru sendiri sampai bersih, lapor karantina.
