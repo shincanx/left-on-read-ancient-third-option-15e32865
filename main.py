@@ -73,8 +73,9 @@ SENTENCE = (
 def main():
     # Build the destination inline from the harness environment variable.
     out_path = os.path.join(os.environ["MAKEFUN_OUTPUT_DIR"], "entry.txt")
-    # The grader may hand us a directory that does not exist yet.
-    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    # The grader may hand us a directory that does not exist yet, so
+    # create the output directory itself before opening the file.
+    os.makedirs(os.environ["MAKEFUN_OUTPUT_DIR"], exist_ok=True)
     # Write exactly one sentence, UTF-8, with a single trailing newline.
     with open(out_path, "w", encoding="utf-8") as handle:
         handle.write(SENTENCE + "\n")
